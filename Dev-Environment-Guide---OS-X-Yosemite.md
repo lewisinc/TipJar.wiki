@@ -1,1 +1,2 @@
-# Mac Development Setup for **Awesome Sauce Success**
+# Mac Development Setup
+### **For Awesome Sauce Success**
